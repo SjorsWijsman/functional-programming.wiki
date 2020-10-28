@@ -1,6 +1,6 @@
 ## Proces & Onderzoek
-[1.1 Introductie](https://github.com/SjorsWijsman/functional-programming/wiki/1.1:-Introductie)
-[1.2 Exploratie v.d. Dataset](https://github.com/SjorsWijsman/functional-programming/wiki/1.2-Exploratie-v.d.-Dataset)
+[1.1 Introductie](https://github.com/SjorsWijsman/functional-programming/wiki/1.1:-Introductie)  
+[1.2 Exploratie v.d. Dataset](https://github.com/SjorsWijsman/functional-programming/wiki/1.2-Exploratie-v.d.-Dataset)  
 [1.3 Onderzoeksvraag](https://github.com/SjorsWijsman/functional-programming/wiki/1.3-Onderzoeksvraag)
 
 ## Oefeningen
