@@ -1,4 +1,4 @@
-## Proces & Onderzoek
+## Proces
 [1.1 Introductie](https://github.com/SjorsWijsman/functional-programming/wiki/1.1-Introductie)  
 [1.2 Exploratie v.d. Dataset](https://github.com/SjorsWijsman/functional-programming/wiki/1.2-Exploratie-v.d.-Dataset)  
 [1.3 Onderzoeksvragen](https://github.com/SjorsWijsman/functional-programming/wiki/1.3-Onderzoeksvragen)  
@@ -10,7 +10,7 @@
 
 ## Oefeningen & Onderzoek
 [2.1 Oefening: Data opschonen](https://github.com/SjorsWijsman/functional-programming/wiki/2.1-Oefening:-Data-opschonen)
+[2.2 Extra Onderzoek: Functional Programming]
 
 ## Extra
 [3.1 Logboek](https://github.com/SjorsWijsman/functional-programming/wiki/3.1-Logboek/)
-[3.2 Extra onderzoek: Functional Programming]
