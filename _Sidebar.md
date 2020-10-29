@@ -8,8 +8,9 @@
 [1.7 Data Opvragen & Verwerken](https://github.com/SjorsWijsman/functional-programming/wiki/1.7-Data-Opvragen-&-Verwerken)  
 [1.8 Schetsen](https://github.com/SjorsWijsman/functional-programming/wiki/1.8-Schetsen)  
 
-## Oefeningen
+## Oefeningen & Onderzoek
 [2.1 Oefening: Data opschonen](https://github.com/SjorsWijsman/functional-programming/wiki/2.1-Oefening:-Data-opschonen)
 
 ## Extra
 [3.1 Logboek](https://github.com/SjorsWijsman/functional-programming/wiki/3.1-Logboek/)
+[3.2 Extra onderzoek: Functional Programming]
