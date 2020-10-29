@@ -10,7 +10,7 @@
 
 ## Oefeningen & Onderzoek
 [2.1 Oefening: Data opschonen](https://github.com/SjorsWijsman/functional-programming/wiki/2.1-Oefening:-Data-opschonen)
-[2.2 Extra Onderzoek: Functional Programming]
+[2.2 Extra Onderzoek: Functional Programming](https://github.com/SjorsWijsman/functional-programming/wiki/2.2-Extra-Onderzoek:-Functional-Programming)
 
 ## Extra
 [3.1 Logboek](https://github.com/SjorsWijsman/functional-programming/wiki/3.1-Logboek/)
