@@ -12,7 +12,7 @@ Deze wiki beschrijft mijn proces tijdens het vak Functional Programming.
 [1.8 Schetsen](https://github.com/SjorsWijsman/functional-programming/wiki/1.8-Schetsen)  
 
 ## Oefeningen & Onderzoek
-[2.1 Oefening: Data opschonen](https://github.com/SjorsWijsman/functional-programming/wiki/2.1-Oefening:-Data-opschonen)
+[2.1 Oefening: Data opschonen](https://github.com/SjorsWijsman/functional-programming/wiki/2.1-Oefening:-Data-opschonen)  
 [2.2 Extra Onderzoek: Functional Programming](https://github.com/SjorsWijsman/functional-programming/wiki/2.2-Extra-Onderzoek:-Functional-Programming)
 
 ## Extra
